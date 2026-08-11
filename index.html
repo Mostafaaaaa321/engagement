@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Mostafa &amp; Rahma | Engagement Invitation 💍</title>
+<meta name="description" content="Join us in celebrating the engagement of Mostafa & Rahma — 20 September 2026 ❤️" />
+
+<!-- ============================================================
+     SOCIAL PREVIEW — replace og:image / twitter:image with your
+     own preview picture once you upload it to ./assets/preview.jpg
+     ============================================================ -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Mostafa & Rahma | Engagement Invitation 💍" />
+<meta property="og:description" content="Join us in celebrating the engagement of Mostafa & Rahma — 20 September 2026 ❤️" />
+<meta property="og:image" content="./assets/preview.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mostafa & Rahma | Engagement Invitation 💍" />
+<meta name="twitter:description" content="Join us in celebrating the engagement of Mostafa & Rahma — 20 September 2026 ❤️" />
+<meta name="twitter:image" content="./assets/preview.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+<!-- floating gold dust particles, purely decorative -->
+<div class="particles" aria-hidden="true" id="particles"></div>
+
+<!-- =====================================================
+     MUSIC TOGGLE — replace ./assets/music.mp3 with your track.
+     Page works perfectly with no console errors if the file
+     is missing.
+     ===================================================== -->
+<button class="music-toggle" id="musicToggle" aria-pressed="false" aria-label="Play background music">
+  <span class="music-icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3" fill="currentColor"/><circle cx="18" cy="16" r="3" fill="currentColor"/></svg>
+  </span>
+  <span class="music-label">Music</span>
+</button>
+<audio id="bgMusic" loop preload="none">
+  <source src="./assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<main>
+
+  <!-- ============================= HERO ============================= -->
+  <section class="hero" id="hero">
+    <div class="hero-frame" aria-hidden="true">
+      <svg class="corner corner-tl" viewBox="0 0 120 120"><use href="#ornament-corner"/></svg>
+      <svg class="corner corner-tr" viewBox="0 0 120 120"><use href="#ornament-corner"/></svg>
+      <svg class="corner corner-bl" viewBox="0 0 120 120"><use href="#ornament-corner"/></svg>
+      <svg class="corner corner-br" viewBox="0 0 120 120"><use href="#ornament-corner"/></svg>
+    </div>
+
+    <div class="hero-content reveal">
+      <p class="eyebrow-ar" lang="ar" dir="rtl">دعوة لحضور حفل خطوبة</p>
+      <p class="eyebrow">Together with their families</p>
+
+      <div class="names">
+        <!-- CUSTOMIZE: Names -->
+        <h1 class="name">Mostafa</h1>
+        <span class="ampersand" aria-hidden="true">&amp;</span>
+        <h1 class="name">Rahma</h1>
+      </div>
+      <p class="names-ar" lang="ar" dir="rtl">مصطفى &amp; رحمة</p>
+
+      <p class="invite-line">invite you to celebrate their engagement</p>
+      <p class="invite-line-ar" lang="ar" dir="rtl">يسعدنا دعوتكم لمشاركتنا فرحتنا واحتفالنا بخطوبتنا</p>
+
+      <div class="hero-date">
+        <span class="hero-date-num">20 · 09 · 2026</span>
+        <span class="hero-date-divider" aria-hidden="true">✦</span>
+        <span class="hero-date-venue">Bride's Home</span>
+      </div>
+
+      <a href="#story" class="scroll-hint" aria-label="Scroll to explore the invitation">
+        <span></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== CODING LOVE STORY ===================== -->
+  <section class="story" id="story">
+    <div class="section-heading reveal">
+      <span class="section-kicker">A love, compiled quietly</span>
+      <h2 class="section-title">Some things are meant to be written in code.<br>Some things are meant to be written in the heart.</h2>
+    </div>
+
+    <div class="terminal-card reveal" id="terminalCard">
+      <div class="terminal-frame" aria-hidden="true">
+        <svg class="terminal-corner tc-tl" viewBox="0 0 60 60"><use href="#ornament-mini"/></svg>
+        <svg class="terminal-corner tc-tr" viewBox="0 0 60 60"><use href="#ornament-mini"/></svg>
+        <svg class="terminal-corner tc-bl" viewBox="0 0 60 60"><use href="#ornament-mini"/></svg>
+        <svg class="terminal-corner tc-br" viewBox="0 0 60 60"><use href="#ornament-mini"/></svg>
+      </div>
+      <div class="terminal-titlebar">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <span class="terminal-name">love_story.js</span>
+        <button class="easter-trigger" id="easterTrigger" aria-label="A small secret lives here">&lt;/&gt;</button>
+      </div>
+      <div class="terminal-body" id="terminalBody" aria-live="polite">
+        <p class="tline"><span class="prompt">&gt;</span> initializing...</p>
+        <p class="tline"><span class="prompt">&gt;</span> finding someone special...</p>
+        <p class="tline"><span class="prompt">&gt;</span> match found <span class="heart">❤️</span></p>
+        <p class="tline"><span class="prompt">&gt;</span> Mostafa + Rahma</p>
+        <p class="tline"><span class="prompt">&gt;</span> status: <span class="status-word">forever</span></p>
+      </div>
+      <p class="terminal-result" id="terminalResult">Mostafa <span class="heart">❤️</span> Rahma</p>
+    </div>
+  </section>
+
+  <!-- ===================== HELLO WORLD EASTER EGG ===================== -->
+  <section class="hello-world">
+    <button class="hello-btn reveal" id="helloBtn" type="button">
+      <span id="helloText">Hello, World! 👋</span>
+    </button>
+  </section>
+
+  <!-- ===================== OUR ALGORITHM ===================== -->
+  <section class="algorithm" id="algorithm">
+    <div class="section-heading reveal">
+      <span class="section-kicker">the logic of us</span>
+      <h2 class="section-title">Our Algorithm</h2>
+    </div>
+
+    <div class="algo-card reveal">
+      <div class="algo-row">
+        <span class="algo-label">Input</span>
+        <span class="algo-value">Two hearts</span>
+      </div>
+      <div class="algo-divider" aria-hidden="true"></div>
+      <div class="algo-row algo-process">
+        <span class="algo-label">Process</span>
+        <ul class="algo-list">
+          <li>a little friendship</li>
+          <li>+ countless conversations</li>
+          <li>+ shared dreams</li>
+          <li>+ lots of laughter</li>
+        </ul>
+      </div>
+      <div class="algo-divider" aria-hidden="true"></div>
+      <div class="algo-row">
+        <span class="algo-label">Output</span>
+        <span class="algo-value algo-output">❤️ Mostafa &amp; Rahma ❤️</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== COUNTDOWN ===================== -->
+  <section class="countdown-section" id="countdown-section">
+    <div class="section-heading reveal">
+      <span class="section-kicker">counting down</span>
+      <h2 class="section-title">Until We Celebrate</h2>
+    </div>
+
+    <div class="countdown reveal" id="countdown" role="timer" aria-live="polite">
+      <div class="count-block">
+        <span class="count-num" id="cd-days">00</span>
+        <span class="count-label">Days</span>
+      </div>
+      <div class="count-block">
+        <span class="count-num" id="cd-hours">00</span>
+        <span class="count-label">Hours</span>
+      </div>
+      <div class="count-block">
+        <span class="count-num" id="cd-minutes">00</span>
+        <span class="count-label">Minutes</span>
+      </div>
+      <div class="count-block">
+        <span class="count-num" id="cd-seconds">00</span>
+        <span class="count-label">Seconds</span>
+      </div>
+    </div>
+    <p class="countdown-done" id="countdownDone" hidden>Today is the day! ❤️</p>
+  </section>
+
+  <!-- ===================== DATE HIGHLIGHT ===================== -->
+  <section class="date-highlight">
+    <div class="date-ornament-wrap reveal">
+      <svg class="date-ring" viewBox="0 0 320 320" aria-hidden="true"><use href="#ornament-ring"/></svg>
+      <div class="date-core">
+        <span class="date-ar-num" lang="ar">٢٠</span>
+        <span class="date-month">SEPTEMBER</span>
+        <span class="date-year">2026</span>
+        <span class="date-ar-full" lang="ar" dir="rtl">٢٠ سبتمبر ٢٠٢٦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EVENT DETAILS ===================== -->
+  <section class="details" id="details">
+    <div class="section-heading reveal">
+      <span class="section-kicker">the particulars</span>
+      <h2 class="section-title">Celebration Details</h2>
+    </div>
+
+    <div class="details-grid">
+      <div class="detail-card reveal">
+        <span class="detail-icon" aria-hidden="true">💍</span>
+        <h3 class="detail-title">Occasion <span lang="ar" dir="rtl">| المناسبة</span></h3>
+        <p class="detail-text">Engagement Celebration</p>
+        <p class="detail-text-ar" lang="ar" dir="rtl">حفل الخطوبة</p>
+      </div>
+      <div class="detail-card reveal">
+        <span class="detail-icon" aria-hidden="true">📅</span>
+        <h3 class="detail-title">Date <span lang="ar" dir="rtl">| التاريخ</span></h3>
+        <p class="detail-text">20 September 2026</p>
+        <p class="detail-text-ar" lang="ar" dir="rtl">٢٠ سبتمبر ٢٠٢٦</p>
+      </div>
+      <div class="detail-card reveal">
+        <span class="detail-icon" aria-hidden="true">📍</span>
+        <h3 class="detail-title">Venue <span lang="ar" dir="rtl">| المكان</span></h3>
+        <p class="detail-text">Bride's Home</p>
+        <p class="detail-text-ar" lang="ar" dir="rtl">منزل العروس</p>
+      </div>
+    </div>
+
+    <button class="save-date-btn reveal" id="saveDateBtn" type="button">Save the Date 📅</button>
+  </section>
+
+  <!-- ===================== FINAL MESSAGE ===================== -->
+  <section class="closing">
+    <div class="closing-ornament" aria-hidden="true">
+      <svg viewBox="0 0 200 60"><use href="#ornament-divider"/></svg>
+    </div>
+    <p class="closing-text-ar reveal" lang="ar" dir="rtl">وجودكم معنا هو أجمل ما يكمل فرحتنا ❤️</p>
+    <p class="closing-text reveal">"Having you with us would make our celebration even more special."</p>
+    <div class="closing-ring reveal" aria-hidden="true">💍</div>
+    <p class="closing-names reveal">Mostafa &amp; Rahma</p>
+    <div class="closing-ornament" aria-hidden="true">
+      <svg viewBox="0 0 200 60"><use href="#ornament-divider"/></svg>
+    </div>
+  </section>
+
+  <div class="secret-message" id="secretMessage" hidden>
+    <div class="secret-inner">
+      <pre class="secret-code">// secret message
+
+if (mostafa === rahma) {
+    forever = true;
+}</pre>
+      <p class="secret-line">You found our little secret ❤️</p>
+      <button class="secret-close" id="secretClose" type="button" aria-label="Close">Close</button>
+    </div>
+  </div>
+
+</main>
+
+<!-- ============ reusable SVG ornaments, drawn once ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="ornament-corner">
+      <path d="M4 116 C4 60 60 4 116 4" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      <path d="M4 100 C4 70 70 4 100 4" fill="none" stroke="currentColor" stroke-width="0.8"/>
+      <circle cx="4" cy="116" r="3" fill="currentColor"/>
+      <circle cx="116" cy="4" r="3" fill="currentColor"/>
+      <path d="M30 96 C40 80 80 40 96 30" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="1 6" stroke-linecap="round"/>
+    </g>
+    <g id="ornament-mini">
+      <path d="M2 40 C2 18 18 2 40 2" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="2" cy="40" r="2" fill="currentColor"/>
+    </g>
+    <g id="ornament-ring">
+      <circle cx="160" cy="160" r="150" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="160" cy="160" r="138" fill="none" stroke="currentColor" stroke-width="0.6" stroke-dasharray="2 10"/>
+      <g stroke="currentColor" stroke-width="1" fill="none">
+        <path d="M160 10 l6 16 -6 6 -6 -6 z"/>
+        <path d="M160 310 l6 -16 -6 -6 -6 6 z"/>
+        <path d="M10 160 l16 6 6 -6 -6 -6 z"/>
+        <path d="M310 160 l-16 6 -6 -6 6 -6 z"/>
+      </g>
+    </g>
+    <g id="ornament-divider">
+      <path d="M0 30 H70" stroke="currentColor" stroke-width="0.8"/>
+      <path d="M130 30 H200" stroke="currentColor" stroke-width="0.8"/>
+      <path d="M85 30 a15 15 0 1 1 30 0 a15 15 0 1 1 -30 0" fill="none" stroke="currentColor" stroke-width="1"/>
+      <circle cx="100" cy="30" r="3" fill="currentColor"/>
+    </g>
+  </defs>
+</svg>
+
+<script src="./script.js"></script>
+</body>
+</html>
